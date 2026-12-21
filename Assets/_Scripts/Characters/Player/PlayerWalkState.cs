@@ -35,7 +35,7 @@ public class PlayerWalkState : PlayerBaseState
         {
             player.SwitchState(player.IdleState);
         }
-        else if (player.IsRunning)
+        else if (player.IsRunning && !player.stamina.IsExhausted)
         {
             player.SwitchState(player.RunState);
         }

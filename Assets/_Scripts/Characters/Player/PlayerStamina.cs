@@ -1,4 +1,6 @@
+
 using UnityEngine;
+using UnityEngine.UI;
 
 public class PlayerStamina : MonoBehaviour
 {
@@ -14,9 +16,21 @@ public class PlayerStamina : MonoBehaviour
     public float slowThreshold = 30f;
     public float recoveryThreshold = 25f;
 
+    [Header("UI")]
+    [SerializeField] private Image staminaBar;
+
     public bool IsExhausted { get; private set; }
 
     private bool isRunning;
+
+    private void Start()
+    {
+        currentStamina = Mathf.Clamp(
+            currentStamina, 0f, maxStamina
+        );
+
+        UpdateStaminaUI();
+    }
 
     private void Update()
     {
@@ -29,7 +43,12 @@ public class PlayerStamina : MonoBehaviour
             currentStamina += recoveryRate * Time.deltaTime;
         }
 
-        currentStamina = Mathf.Clamp(currentStamina, 0f, maxStamina);
+        currentStamina = Mathf.Clamp(
+            currentStamina, 0f, maxStamina
+        );
+
+        // Cập nhật UI
+        UpdateStaminaUI();
 
         // Kiệt sức
         if (currentStamina <= 0f)
@@ -41,6 +60,14 @@ public class PlayerStamina : MonoBehaviour
         if (IsExhausted && currentStamina >= recoveryThreshold)
         {
             IsExhausted = false;
+        }
+    }
+
+    private void UpdateStaminaUI()
+    {
+        if (staminaBar != null && maxStamina > 0f)
+        {
+            staminaBar.fillAmount = currentStamina / maxStamina;
         }
     }
 

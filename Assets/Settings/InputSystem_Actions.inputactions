@@ -43,6 +43,15 @@
                     "initialStateCheck": false
                 },
                 {
+                    "name": "UseItem",
+                    "type": "Button",
+                    "id": "62030ff6-e357-4f75-875d-9a7da6825e79",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
                     "name": "Drop",
                     "type": "Button",
                     "id": "3e230998-3450-4179-abd5-0c73d9c6552e",
@@ -55,6 +64,15 @@
                     "name": "HoldBreath",
                     "type": "Button",
                     "id": "1c2625f6-fd89-4e37-9552-721888abb52a",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "SwitchItem",
+                    "type": "Button",
+                    "id": "d5cad334-1d16-4d0d-9e94-3f321e22203e",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
@@ -218,8 +236,30 @@
                 },
                 {
                     "name": "",
-                    "id": "eff32b38-813f-4fff-9e50-7d0893e5b681",
+                    "id": "87ebd043-0db1-4113-84c0-bab7523f94d5",
                     "path": "<Keyboard>/k",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Keyboard&Mouse",
+                    "action": "UseItem",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "667adbaa-defb-4b04-ae97-6e08d68c041b",
+                    "path": "<Keyboard>/x",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "UseItem",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "eff32b38-813f-4fff-9e50-7d0893e5b681",
+                    "path": "<Keyboard>/l",
                     "interactions": "",
                     "processors": "",
                     "groups": ";Keyboard&Mouse",
@@ -230,7 +270,7 @@
                 {
                     "name": "",
                     "id": "8ad5b17b-31d0-42d9-99e4-5a8436c0288a",
-                    "path": "<Keyboard>/x",
+                    "path": "<Keyboard>/c",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -246,6 +286,39 @@
                     "processors": "",
                     "groups": ";Keyboard&Mouse",
                     "action": "HoldBreath",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "7c00b857-6c36-443e-9d62-47c1b81b8c87",
+                    "path": "<Keyboard>/1",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "SwitchItem",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "d206210a-21ad-4819-aa7e-e0c03b15a0e9",
+                    "path": "<Keyboard>/2",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "SwitchItem",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "1e342905-4815-44c9-9636-18ee6c9b5aee",
+                    "path": "<Keyboard>/3",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "SwitchItem",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
