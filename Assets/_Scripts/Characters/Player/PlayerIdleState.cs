@@ -14,7 +14,14 @@ public class PlayerIdleState : PlayerBaseState
     {
         if (player.MoveInput != Vector2.zero)
         {
-            player.SwitchState(player.WalkState);
+            if (player.IsRunning && !player.stamina.IsExhausted)
+            {
+                player.SwitchState(player.RunState);
+            }
+            else
+            {
+                player.SwitchState(player.WalkState);
+            }
         }
     }
 

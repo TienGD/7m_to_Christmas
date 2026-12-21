@@ -17,6 +17,7 @@ public class PlayerRunState : PlayerBaseState
         }
         else if (player.stamina.IsExhausted)
         {
+            player.StopRunning();
             player.SwitchState(player.WalkState);
         }
     }
